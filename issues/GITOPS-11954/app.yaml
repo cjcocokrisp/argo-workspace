@@ -1,0 +1,14 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  namespace: openshift-gitops
+  name: gitops-11954-test-app
+spec:
+  destination:
+    namespace: openshift-gitops
+    server: 'https://kubernetes.default.svc'
+  project: default
+  source:
+    path: issues/GITOPS-11954/resources
+    repoURL: 'https://github.com/cjcocokrisp/argo-workspace.git'
+    targetRevision: HEAD
