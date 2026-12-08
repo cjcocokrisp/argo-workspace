@@ -1,8 +1,8 @@
 {
   "repoURL": "https://github.com/cjcocokrisp/argo-workspace.git",
-  "drySha": "ba2f02e8982bf54d9711e3d9d818b5b1e943bf5d",
+  "drySha": "34b42d0e407e041a33a8837f5345b8acf34bb8aa",
   "author": "Christopher Coco <ccoco@redhat.com>",
-  "date": "2026-11-16T22:01:22Z",
-  "subject": "add another test for a test of new key",
+  "date": "2026-12-08T20:36:03Z",
+  "subject": "test: test out no branch promoter issue",
   "body": "Signed-off-by: Christopher Coco <ccoco@redhat.com>\n"
 }
